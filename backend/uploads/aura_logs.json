@@ -1,0 +1,36 @@
+[
+  {
+    "type": "session_start",
+    "ts": 1764445963737,
+    "payload": {
+      "seen": true
+    },
+    "receivedAt": "2025-11-29T19:52:43.869Z",
+    "ip": "::1"
+  },
+  {
+    "type": "session_start",
+    "ts": 1764445967478,
+    "payload": {
+      "seen": true
+    },
+    "receivedAt": "2025-11-29T19:52:47.484Z",
+    "ip": "::1"
+  },
+  {
+    "type": "session_start",
+    "ts": 1764533660695,
+    "payload": {
+      "seen": true
+    },
+    "receivedAt": "2025-11-30T20:14:20.704Z",
+    "ip": "::1"
+  },
+  {
+    "type": "energetic_selected",
+    "ts": 1764533663112,
+    "payload": {},
+    "receivedAt": "2025-11-30T20:14:23.114Z",
+    "ip": "::1"
+  }
+]

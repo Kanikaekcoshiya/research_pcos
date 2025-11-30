@@ -1,0 +1,591 @@
+/* ------------------- GLOBAL STYLING ------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: #fff5f8;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ------------------- NAVBAR ------------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(231, 84, 128, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #d63384;
+}
+
+.logo span {
+    color: #ff758f;
+}
+
+.nav-links a, .login-btn {
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #d63384;
+}
+
+.nav-links a:hover, .login-btn:hover {
+    color: #ff758f;
+}
+
+.login-btn {
+    padding: 8px 18px;
+    border-radius: 8px;
+    background: #d63384;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ------------------- HERO ------------------- */
+.hero{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    background: linear-gradient(to right, #ffe3ec, #fff5f8);
+}
+
+.hero-text {
+    flex: 1 1 50%;
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #d63384;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #ff758f;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #d63384;
+}
+
+.hero img {
+    flex: 1 1 40%;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(231, 84, 128, 0.2);
+    overflow: hidden;
+}
+
+/* ------------------- ARTICLES ------------------- */
+.articles-section {
+    padding: 60px;
+}
+
+.articles-section h2 {
+    font-size: 32px;
+    color: #d63384;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.articles-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.article-card {
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(231,84,128,0.1);
+    overflow: hidden;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(231, 84, 128, 0.15);
+}
+
+.article-card img {
+    width: 100%;
+    height: 200px;  /* Increased so all 4 look full and equal */
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.article-card h3 {
+    margin: 15px;
+    color: #d63384;
+}
+
+.article-card p {
+    margin: 0 15px 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.read-btn {
+    display: inline-block;
+    margin: 0 15px 15px;
+    padding: 10px 15px;
+    background: #d63384;
+    color: white;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: #ff758f;
+}
+
+/* ------------------- AWARENESS ------------------- */
+.awareness {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.awareness h2 {
+    font-size: 32px;
+    color: #d63384;
+    margin-bottom: 40px;
+}
+
+.stats-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.stat-card {
+    flex: 1 1 30%;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(231, 84, 128, 0.1);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    color: #ff758f;
+    margin-bottom: 10px;
+}
+
+/* ------------------- FEATURES ------------------- */
+.features {
+    padding: 80px 60px;
+}
+
+.features h2 {
+    font-size: 32px;
+    color: #d63384;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: space-between;
+}
+
+.feature-box {
+    flex: 1 1 22%;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 6px 20px rgba(231, 84, 128, 0.1);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+}
+
+/* ------------------- WHO ------------------- */
+.who {
+    background: #ffe6f0;
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 20px;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+.who h2 {
+    color: #d81b60;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.who ul {
+    list-style: none;
+    padding: 0;
+}
+
+.who ul li {
+    font-size: 18px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ------------------- QUIZ ------------------- */
+.quiz {
+    padding: 80px 40px;
+    text-align: center;
+    background: #ffe3ec;
+}
+
+.quiz h2 {
+    color: #d63384;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.quiz a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: #d63384;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.quiz a:hover {
+    background: #ff758f;
+}
+
+/* ------------------- FAQ ------------------- */
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.faq-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.faq-q {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.faq-a {
+    display: none;
+    margin-top: 5px;
+    color: #555;
+}
+
+/* ------------------- TESTIMONIALS ------------------- */
+.testimonials {
+    background: #fff0f6;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    color: #d81b60;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.testimonials-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 20px 25px;
+    width: 250px;
+    font-style: italic;
+    color: #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* ------------------- FOOTER ------------------- */
+footer {
+    padding: 50px 60px;
+    text-align: center;
+    background: #d63384;
+    color: white;
+    font-weight: 600;
+}
+
+/* ------------------- MODALS ------------------- */
+.modal, .popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-content, .popup-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 380px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    animation: popIn 0.25s ease-out;
+}
+
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.8);}
+    to { opacity: 1; transform: scale(1);}
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.input-field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field label {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.input-field input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.popup-btn {
+    width: 100%;
+    padding: 12px;
+    background: #d63384;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.switch-text span {
+    color: #d63384;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+@media(max-width:1100px){
+    .articles-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:768px){
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-top: 30px;
+        width: 80%;
+        height: 350px;
+    }
+
+    .articles-container {
+        grid-template-columns: repeat(1, 1fr);
+        padding: 0 20px;
+    }
+}
+
+/* ===========================
+   ELEGANT LOGIN & SIGNUP POPUP
+   =========================== */
+.popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+}
+
+.popup-box {
+    width: 420px;
+    background: linear-gradient(135deg, #ffffff, #ffe0ec);
+    border-radius: 20px;
+    padding: 35px 40px;
+    box-shadow: 0 15px 40px rgba(231, 84, 128, 0.25);
+    animation: popIn 0.25s ease-out;
+    position: relative;
+}
+
+.popup-box h2 {
+    font-size: 26px;
+    color: #d63384;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.popup-box .close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-size: 26px;
+    cursor: pointer;
+    color: #d63384;
+    transition: 0.3s;
+}
+
+.popup-box .close:hover {
+    color: #ff4f8a;
+}
+
+.input-field {
+    margin-bottom: 18px;
+}
+
+.input-field label {
+    font-size: 15px;
+    color: #d63384;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-field input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #f3b6cc;
+    background: #fff;
+    transition: all 0.3s;
+}
+
+.input-field input:focus {
+    border-color: #d63384;
+    box-shadow: 0 0 6px rgba(214, 51, 132, 0.3);
+    outline: none;
+}
+
+.popup-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #ff6fa3, #d63384);
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.popup-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(214, 51, 132, 0.35);
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.switch-text span {
+    color: #d63384;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.switch-text span:hover {
+    color: #ff5495;
+}
+
+/* Popup animation */
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+

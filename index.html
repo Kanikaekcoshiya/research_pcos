@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCOS Care</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="aura-chat.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">PCOS<span>Care</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="assessment.html">Assessment</a>
+            <span class="login-btn" onclick="openLogin()">Login</span>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Your PCOS Awareness Companion</h1>
+            <p>Understand symptoms, diagnosis, lifestyle tips, and take a quick self-assessment.</p>
+            <a class="cta-btn" href="assessment.html">Start Assessment →</a>
+        </div>
+        <img src="images/main.jpg" alt="PCOS Awareness Image">
+    </section>
+
+    <!-- ARTICLE SECTION -->
+    <section class="articles-section">
+        <h2>Learn About PCOS</h2>
+        <div class="articles-container">
+            <div class="article-card">
+                <img src="images/one.jpg" alt="What is PCOS">
+                <h3>What is PCOS?</h3>
+                <p>A clear explanation of PCOS.</p>
+                <a href="article-what-is-pcos.html" class="read-btn">Read More</a>
+            </div>
+            <div class="article-card">
+                <img src="images/two.jpg" alt="Symptoms">
+                <h3>Symptoms</h3>
+                <p>Know what signs to look for.</p>
+                <a href="article-symptoms.html" class="read-btn">Read More</a>
+            </div>
+            <div class="article-card">
+                <img src="images/third.jpg" alt="Diagnosis">
+                <h3>Diagnosis</h3>
+                <p>Learn how PCOS is clinically detected.</p>
+                <a href="article-diagnosis.html" class="read-btn">Read More</a>
+            </div>
+            <div class="article-card">
+                <img src="images/four.jpg" alt="Lifestyle & Diet">
+                <h3>Lifestyle & Diet</h3>
+                <p>Habits that help reduce symptoms.</p>
+                <a href="article-lifestyle.html" class="read-btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARENESS SECTION -->
+    <section class="awareness">
+        <h2>Why PCOS Awareness Matters</h2>
+        <div class="stats-boxes">
+            <div class="stat-card">
+                <h3>1 in 5</h3>
+                <p>Women in India have PCOS</p>
+            </div>
+            <div class="stat-card">
+                <h3>70%</h3>
+                <p>Remain undiagnosed</p>
+            </div>
+            <div class="stat-card">
+                <h3>40%</h3>
+                <p>Face fertility challenges</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <h2>What This App Offers</h2>
+        <div class="feature-grid">
+            <div class="feature-box">Self-assessment Test</div>
+            <div class="feature-box">AI Chat Support</div>
+            <div class="feature-box">Trusted Articles</div>
+            <div class="feature-box">Lifestyle Guidance</div>
+        </div>
+    </section>
+
+    <!-- WHO APP IS FOR -->
+    <section class="who">
+    <h2>Who Is This For? 🌸</h2>
+    <ul>
+        <li>🌷 Girls facing irregular periods</li>
+        <li>🤰 Women planning pregnancy</li>
+        <li>🧒 Teens confused about symptoms</li>
+        <li>💡 Anyone wanting awareness</li>
+        <li>🏃‍♀️ Active women seeking health guidance</li>
+        <li>🥗 Women looking for lifestyle & diet tips</li>
+    </ul>
+</section>
+
+    <!-- QUIZ TEASER -->
+    <section class="quiz">
+        <h2>Curious About Your Symptoms?</h2>
+        <p>Take the 2-minute assessment to check your risk level.</p>
+        <a href="assessment.html">Start Now →</a>
+    </section>
+
+    <!-- FAQ -->
+    <!-- FAQ -->
+<section class="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-grid">
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">What causes PCOS?</div>
+            <div class="faq-a">Hormonal imbalance and insulin resistance.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Is PCOS curable?</div>
+            <div class="faq-a">It is manageable but not fully curable.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">What are common symptoms?</div>
+            <div class="faq-a">Irregular periods, acne, hair thinning, weight gain, and excessive hair growth.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Can PCOS affect fertility?</div>
+            <div class="faq-a">Yes, PCOS can cause difficulties in conceiving due to irregular ovulation.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">How is PCOS diagnosed?</div>
+            <div class="faq-a">Through clinical evaluation, blood tests for hormones, and ultrasound of the ovaries.</div>
+        </div>
+
+        <!-- <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Can lifestyle changes help?</div>
+            <div class="faq-a">Yes, a healthy diet, exercise, and weight management can significantly reduce symptoms.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Is PCOS only a reproductive issue?</div>
+            <div class="faq-a">No, it can also increase risks of diabetes, heart disease, and metabolic issues.</div>
+        </div>
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Do teenagers get PCOS?</div>
+            <div class="faq-a">Yes, PCOS can appear in adolescence, especially after the first few years of menstruation.</div>
+        </div> -->
+
+        <div class="faq-box">
+            <div class="faq-q" onclick="toggleFAQ(this)">Can PCOS symptoms be mistaken for something else?</div>
+            <div class="faq-a">Yes, symptoms may overlap with thyroid disorders or other hormonal conditions, so proper diagnosis is important.</div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+    <h2>What Users Say 💬</h2>
+    <div class="testimonials-container">
+        <div class="testimonial-card">“The quiz helped me understand my symptoms!”</div>
+        <div class="testimonial-card">“Very simple and clear information.”</div>
+        <div class="testimonial-card">“The AI chat support is amazing! 🧠”</div>
+        <div class="testimonial-card">“I learned so much about lifestyle changes! 🌿”</div>
+        <div class="testimonial-card">“Highly recommended for anyone with irregular cycles! 🌸”</div>
+        <div class="testimonial-card">“User-friendly and informative 💖”</div>
+    </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 PCOS Care • All Rights Reserved
+    </footer>
+
+    <!-- LOGIN & SIGNUP MODALS -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <h2>Login</h2>
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button class="modal-btn">Login</button>
+        </div>
+    </div>
+
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <h2>Sign Up</h2>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button class="modal-btn">Create Account</button>
+        </div>
+    </div>
+
+   <!-- LOGIN POPUP -->
+<div class="popup-overlay login-popup">
+    <div class="popup-box">
+        <span class="close">&times;</span>
+        <h2>Welcome Back 💗</h2>
+
+        <form>
+            <div class="input-field">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-field">
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+            </div>
+
+            <button class="popup-btn">Login</button>
+
+            <p class="switch-text">
+                New here? <span class="switch-to-signup">Create an account</span>
+            </p>
+        </form>
+    </div>
+</div>
+
+<!-- SIGNUP POPUP -->
+<div class="popup-overlay signup-popup">
+    <div class="popup-box">
+        <span class="close">&times;</span>
+        <h2>Create Account 🌸</h2>
+
+        <form>
+            <div class="input-field">
+                <label>Name</label>
+                <input type="text" placeholder="Enter name" required>
+            </div>
+
+            <div class="input-field">
+                <label>Email</label>
+                <input type="email" placeholder="Enter email" required>
+            </div>
+
+            <div class="input-field">
+                <label>Password</label>
+                <input type="password" placeholder="Create password" required>
+            </div>
+
+            <button class="popup-btn">Sign Up</button>
+
+            <p class="switch-text">
+                Already have an account? <span class="switch-to-login">Login</span>
+            </p>
+        </form>
+    </div>
+</div>
+
+
+    <!-- Aura Chat Widget -->
+    <div id="aura-chat-root">
+        <button id="aura-toggle" aria-label="Open Aura chat">Aura</button>
+        <div id="aura-widget" aria-hidden="true">
+            <div class="aura-header">
+                <div class="aura-title">Aura — PCOS Wellness Companion</div>
+                <button id="aura-close" aria-label="Close">✕</button>
+            </div>
+            <div id="aura-messages" class="aura-messages"></div>
+            <div id="aura-options" class="aura-options"></div>
+            <div class="aura-footer">
+                <button id="aura-clear" class="aura-small">Clear</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="aura-chat.js"></script>
+    <script>
+        function openLogin() {
+            loginModal.style.display = "flex";
+            signupModal.style.display = "none";
+        }
+        function openSignup() {
+            signupModal.style.display = "flex";
+            loginModal.style.display = "none";
+        }
+        function toggleFAQ(el) {
+            let answer = el.nextElementSibling;
+            answer.style.display = answer.style.display === "block" ? "none" : "block";
+        }
+        window.onclick = function(e) {
+            if (e.target.classList.contains("modal")) {
+                e.target.style.display = "none";
+            }
+        };
+    </script>
+</body>
+</html>

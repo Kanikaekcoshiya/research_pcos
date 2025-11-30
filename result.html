@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PCOS Assessment Results</title>
+    <link rel="stylesheet" href="result.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="result-container fade-in">
+
+        <h1 class="title">Your PCOS Assessment Result</h1>
+
+        <!-- CASE 1: Only Hormone Data -->
+        <div id="hormoneOnlySection" class="hidden">
+            <!-- Hormone Analysis Card -->
+            <div class="analysis-card glass hormone-card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-flask"></i> Hormone-Based Analysis</h2>
+                    <span class="model-badge">Gradient Boosting Model</span>
+                </div>
+                
+                <div class="score-display">
+                    <div id="hormoneScoreCircle" class="score-circle">0%</div>
+                    <div id="hormoneRiskBadge" class="risk-badge">Loading...</div>
+                </div>
+
+                <div class="analysis-details">
+                    <p id="hormoneSummary" class="summary-text">Analyzing your details...</p>
+                </div>
+
+                <div class="suggestion-box">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <p>For more accurate assessment, consider uploading an ultrasound image to combine with your hormone data.</p>
+                    <button class="upload-suggestion-btn" onclick="window.location.href='assessment.html#step5'">
+                        <i class="fa-solid fa-image"></i> Upload Ultrasound
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CASE 2: Only Ultrasound Data -->
+        <div id="ultrasoundOnlySection" class="hidden">
+            <div class="info-banner warning-banner">
+                <i class="fa-solid fa-exclamation-triangle"></i>
+                <p>Hormone inputs were not provided — ultrasound result shown alone.</p>
+            </div>
+
+            <div class="analysis-card glass ultrasound-card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-image"></i> Ultrasound Analysis</h2>
+                    <span class="model-badge">MobileNetV2 Model</span>
+                </div>
+
+                <div id="ultraImagePreview" class="image-preview hidden">
+                    <img id="ultraImage" src="" alt="Ultrasound scan" />
+                </div>
+
+                <div class="score-display">
+                    <div id="ultraScoreCircle" class="score-circle">0%</div>
+                    <div id="ultraRiskBadge" class="risk-badge">Loading...</div>
+                </div>
+
+                <div class="analysis-details">
+                    <div class="detail-row">
+                        <span class="detail-label">Predicted Class:</span>
+                        <span id="ultraPredictedClass" class="detail-value">--</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Confidence:</span>
+                        <span id="ultraConfidence" class="detail-value">--</span>
+                    </div>
+                    <p class="note-text">
+                        <i class="fa-solid fa-info-circle"></i> This result is based only on image analysis.
+                    </p>
+                </div>
+
+                <div class="suggestion-box">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <p>For a comprehensive assessment, fill out the hormone questionnaire to combine with ultrasound analysis.</p>
+                    <button class="upload-suggestion-btn" onclick="window.location.href='assessment.html'">
+                        <i class="fa-solid fa-clipboard-question"></i> Fill Hormone Assessment
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CASE 3: Both Hormone + Ultrasound -->
+        <div id="combinedSection" class="hidden">
+            <!-- Hormone Analysis -->
+            <div class="analysis-card glass hormone-card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-flask"></i> Hormone Analysis</h2>
+                    <span class="model-badge">Gradient Boosting</span>
+                </div>
+                
+                <div class="score-display">
+                    <div id="combinedHormoneScore" class="mini-score">0%</div>
+                    <div id="combinedHormoneRisk" class="mini-risk-badge">--</div>
+                </div>
+
+                <div class="analysis-details">
+                    <p id="combinedHormoneSummary" class="summary-text">--</p>
+                </div>
+            </div>
+
+            <!-- Ultrasound Analysis -->
+            <div class="analysis-card glass ultrasound-card">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-image"></i> Ultrasound Analysis</h2>
+                    <span class="model-badge">MobileNetV2</span>
+                </div>
+
+                <div id="combinedUltraImagePreview" class="image-preview hidden">
+                    <img id="combinedUltraImage" src="" alt="Ultrasound scan" />
+                </div>
+
+                <div class="score-display">
+                    <div id="combinedUltraScore" class="mini-score">0%</div>
+                    <div id="combinedUltraRisk" class="mini-risk-badge">--</div>
+                </div>
+
+                <div class="analysis-details">
+                    <div class="detail-row">
+                        <span class="detail-label">Predicted Class:</span>
+                        <span id="combinedUltraClass" class="detail-value">--</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Confidence:</span>
+                        <span id="combinedUltraConfidence" class="detail-value">--</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Combined Assessment -->
+            <div class="analysis-card glass combined-summary">
+                <div class="card-header">
+                    <h2><i class="fa-solid fa-chart-line"></i> Final Assessment Summary</h2>
+                </div>
+
+                <div class="combined-score-display">
+                    <div id="combinedScoreCircle" class="score-circle large">0%</div>
+                    <div id="combinedRiskBadge" class="risk-badge large">Loading...</div>
+                </div>
+
+               
+
+                <div class="analysis-details">
+                    <p id="combinedSummary" class="summary-text">--</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommendations (shown for all cases) -->
+        <div class="recommend glass">
+            <h3><i class="fa-solid fa-list-check"></i> Recommendations For You</h3>
+            <ul id="recoList"></ul>
+        </div>
+
+        <button class="retake-btn" onclick="window.location.href='assessment.html'">
+            <i class="fa-solid fa-redo"></i> Retake Assessment
+        </button>
+
+    </div>
+
+    <script src="result.js"></script>
+</body>
+</html>

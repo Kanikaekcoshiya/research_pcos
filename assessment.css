@@ -1,0 +1,321 @@
+/* --------------------------
+  GLOBAL
+---------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(145deg, #ffe6f0, #fff0f5, #ffe8ee);
+  min-height: 100vh;
+  overflow-x: hidden;
+  padding: 40px 0;
+  color: #7a006a;
+}
+
+/* --------------------------
+  BACKGROUND BLOBS
+---------------------------*/
+.blob {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #ffbfd9;
+  border-radius: 50%;
+  filter: blur(130px);
+  z-index: -1;
+}
+
+.blob1 {
+  top: -100px;
+  left: -60px;
+}
+
+.blob2 {
+  bottom: -100px;
+  right: -60px;
+}
+
+/* --------------------------
+  CONTAINER
+---------------------------*/
+.container {
+  width: 90%;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* --------------------------
+  PROGRESS BAR
+---------------------------*/
+.progress-wrapper {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #ffd6e8;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff4db2, #ffa3c9);
+  transition: 0.4s ease;
+  border-radius: 20px;
+}
+
+#progressText {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #a3006f;
+}
+
+/* --------------------------
+  FORM BOX
+---------------------------*/
+.form-box {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  padding: 35px 30px;
+  border-radius: 25px;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+/* STEP ANIMATION */
+.step {
+  display: none;
+  animation: fadeSlide 0.5s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
+
+.step.active {
+  display: block;
+}
+
+/* --------------------------
+  INPUTS
+---------------------------*/
+.input-group {
+  position: relative;
+  margin: 25px 0;
+}
+
+.input-group i {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #e60073;
+  font-size: 18px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px 12px 42px;
+  border-radius: 15px;
+  border: 2px solid #ffc1e3;
+  outline: none;
+  background: #fff7fb;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #ff3399;
+  box-shadow: 0 4px 12px rgba(255, 77, 178, 0.2);
+}
+
+.input-group label {
+  position: absolute;
+  top: 12px;
+  left: 42px;
+  color: #a54a8d;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group input:valid + label {
+  top: -10px;
+  left: 35px;
+  font-size: 12px;
+  background: white;
+  padding: 0 6px;
+  color: #ff007f;
+  z-index: 2;
+}
+
+.input-group input::placeholder {
+  color: #c0c0c0;
+  opacity: 0.7;
+}
+
+/* Inline fields */
+.input-inline {
+  display: flex;
+  gap: 15px;
+}
+
+/* BMI Box */
+.bmi-box {
+  background: #ffe6f7;
+  padding: 14px;
+  text-align: center;
+  border-radius: 12px;
+  margin-top: 12px;
+  font-weight: 600;
+  color: #9b0071;
+  box-shadow: 0 4px 12px rgba(255, 77, 178, 0.2);
+}
+
+/* --------------------------
+  RADIO + CHECKBOX
+---------------------------*/
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  font-weight: 500;
+  color: #7a006a;
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  font-weight: 500;
+  color: #7a006a;
+}
+
+.extra-fields.hidden {
+  display: none;
+}
+
+/* --------------------------
+  UPLOAD BOX
+---------------------------*/
+.upload-box {
+  border: 2px dashed #ff8cc0;
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  color: #b30086;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: #fff0f7;
+}
+
+.upload-box:hover {
+  background: #ffe6f4;
+  transform: scale(1.02);
+}
+
+.upload-box i {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #ff3399;
+}
+
+.upload-box small {
+  display: block;
+  margin-top: 6px;
+  color: #a35b9b;
+}
+
+.upload-hint {
+  margin-top: 12px;
+  padding: 10px;
+  background: rgba(255, 110, 196, 0.12);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: #7a006a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.upload-hint i {
+  color: #ff4db2;
+}
+
+/* --------------------------
+  BUTTONS
+---------------------------*/
+button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #ff4db2, #ff92c2);
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin-top: 22px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff3399, #ff7bb8);
+  box-shadow: 0 6px 16px rgba(255, 77, 178, 0.25);
+}
+
+.prev-btn {
+  background: #ffb6d9;
+  color: #7a006a;
+}
+
+.prev-btn:hover {
+  background: #ffa3cc;
+}
+
+/* --------------------------
+  HEADINGS & TEXT
+---------------------------*/
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #a1006a;
+  font-weight: 700;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #7a006a;
+}
+
+/* --------------------------
+  CHECKBOX + RADIO STYLING
+---------------------------*/
+input[type="checkbox"], input[type="radio"] {
+  accent-color: #ff4db2;
+}
+
+/* --------------------------
+  RESPONSIVE
+---------------------------*/
+@media (max-width: 600px) {
+  .input-inline {
+    flex-direction: column;
+  }
+
+  .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+}

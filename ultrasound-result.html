@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ultrasound Analysis Results</title>
+    <link rel="stylesheet" href="ultrasound-result.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="result-container fade-in">
+
+        <h1 class="title">
+            <i class="fa-solid fa-image"></i> Ultrasound Analysis Result
+        </h1>
+
+        <!-- Uploaded Image Preview -->
+        <div class="image-preview glass" id="imagePreview">
+            <h3>Uploaded Ultrasound Image</h3>
+            <img id="ultraImage" src="" alt="Ultrasound scan" />
+        </div>
+
+        <!-- Animated Score -->
+        <div class="score-card glass">
+            <h2>PCOS Probability Score</h2>
+            <div id="scoreCircle" class="score-circle">0%</div>
+        </div>
+
+        <!-- Risk Level -->
+        <div id="riskLevel" class="risk-badge">Loading...</div>
+
+        <!-- Prediction Details -->
+        <div class="summary glass">
+            <h3>AI Analysis Summary</h3>
+            <p id="summaryText">Analyzing your ultrasound image...</p>
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label">Predicted Class:</span>
+                    <span id="predictedClass" class="detail-value">--</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Confidence:</span>
+                    <span id="confidence" class="detail-value">--</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommendations -->
+        <div class="recommend glass">
+            <h3>Recommendations Based on Ultrasound</h3>
+            <ul id="recoList"></ul>
+        </div>
+
+        <div class="button-group">
+            <button class="retake-btn" onclick="window.location.href='assessment.html'">
+                <i class="fa-solid fa-arrow-left"></i> Back to Assessment
+            </button>
+            <button class="analyze-btn" onclick="window.location.href='assessment.html#step5'">
+                <i class="fa-solid fa-image"></i> Analyze Another Image
+            </button>
+        </div>
+
+    </div>
+
+    <script src="ultrasound-result.js"></script>
+</body>
+</html>
+

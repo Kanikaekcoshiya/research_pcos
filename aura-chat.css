@@ -1,0 +1,158 @@
+/* Aura Chat Widget Styles - Enhanced Modern Design */
+* { --aura-purple: #6a0dad; --aura-pink: #ff3e8d; --aura-light-bg: #f8f5ff; --aura-light-purple: #f2e9ff; }
+
+@keyframes slideIn { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+#aura-chat-root {
+    position: fixed; right: 24px; bottom: 24px; z-index: 9999; font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+}
+
+#aura-toggle {
+    background: linear-gradient(135deg, var(--aura-purple), var(--aura-pink));
+    color: #fff; border: none; width: 72px; height: 72px; border-radius: 50%;
+    box-shadow: 0 8px 24px rgba(106, 13, 173, 0.35);
+    cursor: pointer; font-weight: 700; font-size: 28px;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: flex; align-items: center; justify-content: center;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+#aura-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 32px rgba(106, 13, 173, 0.45);
+}
+
+#aura-toggle:active { transform: scale(0.95); }
+
+#aura-widget {
+    width: 360px; max-width: calc(100vw - 48px); height: 540px;
+    background: #fff; border-radius: 16px;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.15);
+    overflow: hidden; display: none; flex-direction: column;
+    animation: slideIn 0.4s ease-out;
+}
+
+#aura-widget[aria-hidden="false"] { display: flex; }
+
+.aura-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 18px; background: linear-gradient(135deg, var(--aura-purple) 0%, var(--aura-pink) 100%);
+    color: white; box-shadow: 0 4px 12px rgba(106, 13, 173, 0.2);
+}
+
+.aura-title {
+    font-weight: 700; font-size: 16px; letter-spacing: 0.5px;
+}
+
+#aura-close {
+    background: transparent; border: none; color: white; font-size: 24px;
+    cursor: pointer; transition: transform 0.2s;
+    display: flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px;
+}
+
+#aura-close:hover { transform: scale(1.2) rotate(90deg); }
+
+.aura-messages {
+    padding: 18px; height: calc(100% - 160px); overflow-y: auto;
+    background: linear-gradient(180deg, var(--aura-light-bg) 0%, #fff 100%);
+    scroll-behavior: smooth;
+}
+
+.aura-messages::-webkit-scrollbar { width: 6px; }
+.aura-messages::-webkit-scrollbar-track { background: transparent; }
+.aura-messages::-webkit-scrollbar-thumb { background: #d8c9e8; border-radius: 3px; }
+.aura-messages::-webkit-scrollbar-thumb:hover { background: #c4aed8; }
+
+.aura-msg {
+    margin-bottom: 14px; display: flex; animation: fadeIn 0.3s ease-out;
+}
+
+.aura-msg.aura { justify-content: flex-start; }
+.aura-msg.user { justify-content: flex-end; }
+
+.msg-bubble {
+    max-width: 80%; padding: 12px 16px; border-radius: 16px;
+    font-size: 14px; line-height: 1.4; word-wrap: break-word;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.aura .msg-bubble {
+    background: var(--aura-light-purple);
+    color: #3a1a5b;
+    border-bottom-left-radius: 4px;
+}
+
+.user .msg-bubble {
+    background: linear-gradient(135deg, var(--aura-purple), var(--aura-pink));
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.aura-options {
+    padding: 14px 18px; display: flex; flex-wrap: wrap; gap: 10px;
+    border-top: 1px solid #e8ddf5; background: #fff;
+    max-height: 160px; overflow-y: auto;
+}
+
+.aura-options::-webkit-scrollbar { height: 4px; }
+.aura-options::-webkit-scrollbar-thumb { background: #d8c9e8; border-radius: 2px; }
+
+.aura-options button {
+    background: linear-gradient(135deg, #f3f0fa, #faf8ff);
+    border: 2px solid #e5d9f8; color: var(--aura-purple); padding: 10px 14px;
+    border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 13px;
+    transition: all 0.2s ease;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.aura-options button:hover {
+    background: linear-gradient(135deg, #e8dff5, #f5f1fa);
+    border-color: var(--aura-purple);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(106, 13, 173, 0.15);
+}
+
+.aura-options button:active { transform: translateY(0); }
+
+.aura-options button.primary {
+    background: linear-gradient(135deg, var(--aura-purple), var(--aura-pink));
+    color: #fff;
+    border-color: var(--aura-purple);
+}
+
+.aura-options button.primary:hover {
+    box-shadow: 0 6px 16px rgba(106, 13, 173, 0.3);
+    transform: translateY(-3px);
+}
+
+.aura-footer {
+    padding: 12px 18px; border-top: 1px solid #e8ddf5;
+    display: flex; justify-content: flex-end; gap: 10px;
+    background: #fafaf8;
+}
+
+.aura-small {
+    background: transparent; border: 2px solid #d8c9e8; color: var(--aura-purple);
+    padding: 8px 12px; border-radius: 8px; cursor: pointer;
+    font-weight: 600; font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+.aura-small:hover {
+    background: var(--aura-light-purple);
+    border-color: var(--aura-purple);
+}
+
+@media (max-width: 480px) {
+    #aura-chat-root { right: 12px; bottom: 12px; }
+    #aura-toggle { width: 60px; height: 60px; font-size: 24px; }
+    #aura-widget { width: 100%; height: 100%; max-height: 100vh; border-radius: 8px; }
+    .aura-options { gap: 8px; }
+}
